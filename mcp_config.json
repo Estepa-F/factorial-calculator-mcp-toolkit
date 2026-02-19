@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "factorial-calculator": {
+      "command": "python",
+      "args": [
+        "src/server.py"
+      ],
+      "env": {},
+      "description": "MCP Server with factorial calculation tools"
+    }
+  }
+}
